@@ -23,8 +23,8 @@
 | 08 | Классический ML | [Оценка рыночной стоимости автомобилей](./08.%20Numerical%20methods) | Regression | LightGBM, Scikit-learn, Pandas, NumPy, Feature Engineering |
 | 07 | PySpark | [Оценка рисков бурения скважин](./07.%20Big%20Data%20Systems) | Business Analytics | PySpark, SQL, Pandas, Pandas UDFs |
 | 06 | EDA и бизнес-аналитика | [Оптимизация выручки с помощью ML](./06.%20ML%20in%20business) | Business Analytics, ML | Scikit-learn, Pandas, NumPy, Бизнес-метрики |
-| 05 | Классический ML | [HR-аналитика: отток и удовлетворенность сотрудников](./05.%20HR-analytics) | Classification, Regression | Scikit-learn, CatBoost, Pandas, EDA |
-| 04 | Классический ML | [Прогнозирование активности клиентов](./04.%20Supervised%20learning.%20Model%20quality) | Regression / Classification | Scikit-learn (Pipeline, GridSearchCV), Pandas |
+| 05 | Классический ML | [HR-аналитика: прогнозирование оттока и удовлетворенности сотрудников](./05.%20HR-analytics) | Classification, Regression | Scikit-learn, CatBoost, Pandas, EDA |
+| 04 | Классический ML | [Прогнозирование снижения покупательской активности и сегментация клиентов](./04.%20Supervised%20learning.%20Model%20quality) | Regression, Classification | Scikit-learn (Pipeline, GridSearchCV), Pandas |
 | 03 | Классический ML | [Прогнозирование вкуса и удоя](./03.%20Linear%20models%20in%20ML) | Regression, Classification | Scikit-learn, Pandas, NumPy, Matplotlib |
 | 02 | EDA и бизнес-аналитика | [Анализ сервиса аренды самокатов](./02.%20Statistical%20data%20analysis) | Statistical Analysis | SciPy, Pandas, Seaborn, Statsmodels |
 | 01 | EDA и бизнес-аналитика | [Исследование рынка российского кинопроката](./01.%20Preprocessing%20and%20EDA) | EDA, Data Preprocessing | Pandas, NumPy, Matplotlib, Seaborn |
