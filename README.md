@@ -32,8 +32,9 @@
 ## 🛠 Технологии и инструменты
 
 *   **Языки и БД:** Python, SQL (PostgreSQL, BigQuery, SQLite)
-*   **Big Data / Обработка данных:** PySpark
-*   **ML и Статистика:** Scikit-learn, LightGBM, CatBoost, XGBoost, PyTorch, TensorFlow/Keras, SciPy, Statsmodels, Bootstrap, SHAP
+*   **Big Data / Обработка данных:** PySpark (Spark SQL, Spark ML, Pandas UDFs), Pandas, NumPy
+*   **ML и Статистика:** Scikit-learn (Pipeline, ColumnTransformer, GridSearchCV, RandomizedSearchCV), LightGBM, CatBoost, XGBoost, PyTorch, TensorFlow/Keras, SciPy, Statsmodels, Imblearn, Bootstrap, SHAP, NLTK, TF-IDF
+*   **CV и NLP:** Computer Vision, Transfer Learning, мультимодальный ML (NLP + CV)
 *   **Визуализация:** Matplotlib, Seaborn
 *   **Инструменты:** Git, Jupyter Notebook, Redash
 
