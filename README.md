@@ -40,5 +40,4 @@
 ## 📬 Контакты
 
 *   **Email:** [innakiseleva.work@gmail.com](mailto:innakiseleva.work@gmail.com)
-*   **Telegram:** [@pereydi_rubicon](https://t.me/pereydi_rubicon) 
-*   **Резюме на hh.ru:** [ссылка на резюме](https://yoshkar-ola.hh.ru/resume/fb8b9e9fff116ab96f0039ed1f4c5a74574950)
+*   **Telegram:** [@pereydi_rubicon](https://t.me/pereydi_rubicon)
