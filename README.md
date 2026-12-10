@@ -27,6 +27,7 @@
 | 04 | Классический ML | [Прогнозирование снижения покупательской активности и сегментация клиентов](./04.%20Supervised%20learning.%20Model%20quality) | Regression, Classification | Scikit-learn (Pipeline, GridSearchCV), Pandas |
 | 03 | Классический ML | [Прогнозирование удоя и вкуса молока](./03.%20Linear%20models%20in%20ML) | Regression, Classification | Scikit-learn, Pandas, NumPy, Matplotlib |
 | 02 | EDA и бизнес-аналитика | [Исследование сервиса аренды самокатов](./02.%20Statistical%20data%20analysis) | Statistical Analysis | SciPy, Pandas, Seaborn, Statsmodels |
+| 1.1 | EDA и бизнес-аналитика | [Исследование надёжности заёмщиков для кредитного скоринга](./1.1%20Preprocessing%20and%20EDA/Borrower_Reliability_Assessment_for_Credit_Scoring.ipynb) | EDA, Data Preprocessing | Pandas, NumPy|
 | 01 | EDA и бизнес-аналитика | [Исследование рынка российского кинопроката](./01.%20Preprocessing%20and%20EDA) | EDA, Data Preprocessing | Pandas, NumPy, Matplotlib, Seaborn |
 
 ## 🛠 Технологии и инструменты
